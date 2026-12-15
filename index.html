@@ -1,566 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohsin Raza — Data, AI, Cloud &amp; Python/IoT Engineer | Nuremberg, Germany</title>
-  <meta name="description" content="Portfolio of Mohsin Raza — M.Sc. Artificial Intelligence at FAU Erlangen-Nürnberg, MS CS Gold Medalist, ex-Ingersoll Rand Working Student (Grade 1 reference), specializing in Data Analytics, Applied AI/ML, Cloud Modernization, and Python/IoT Engineering.">
-  <meta name="author" content="Mohsin Raza">
-
-  <!-- Open Graph / LinkedIn Preview -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohsin Raza | Machine learning and data, Nuremberg</title>
+  <meta name="description" content="Mohsin Raza, M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg with an M.S. in Computer Science. Machine learning, data and Python projects with code and measured results.">
+  <link rel="canonical" href="https://mohsinraza512.github.io/">
+  <link rel="alternate" hreflang="en" href="https://mohsinraza512.github.io/">
+  <link rel="alternate" hreflang="de" href="https://mohsinraza512.github.io/de/">
+  <link rel="alternate" hreflang="x-default" href="https://mohsinraza512.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b4f46">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mohsinraza512.github.io/">
-  <meta property="og:title" content="Mohsin Raza — Data, AI, Cloud &amp; Python/IoT Engineer">
-  <meta property="og:description" content="M.Sc. AI @ FAU Erlangen-Nürnberg | MS CS Gold Medal | Enterprise Data Modernization (Ingersoll Rand) &amp; Applied ML/AI Projects. Based in Nuremberg, Germany.">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Mohsin Raza — Data, AI, Cloud &amp; Python/IoT Engineer">
-  <meta name="twitter:description" content="M.Sc. AI @ FAU Erlangen-Nürnberg | MS CS Gold Medal | Applied ML/AI, Data Engineering &amp; Cloud/IoT Portfolio.">
-
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Mohsin Raza | Machine learning and data, Nuremberg">
+  <meta property="og:description" content="Mohsin Raza, M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg with an M.S. in Computer Science. Machine learning, data and Python projects with code and measured results.">
+  <meta property="og:image" content="https://mohsinraza512.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mohsin Raza, machine learning and data, Nuremberg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>try{var m=localStorage.getItem("mr_portfolio_theme");if(m==="dark"||m==="light")document.documentElement.dataset.theme=m}catch(e){}</script>
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://mohsinraza512.github.io/", "inLanguage": "en", "mainEntity": {"@type": "Person", "name": "Mohsin Raza", "url": "https://mohsinraza512.github.io/", "description": "Mohsin Raza, M.Sc. Artificial Intelligence student at FAU Erlangen-Nürnberg with an M.S. in Computer Science. Machine learning, data and Python projects with code and measured results.", "address": {"@type": "PostalAddress", "addressLocality": "Nuremberg", "addressCountry": "DE"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The University of Lahore"}, {"@type": "CollegeOrUniversity", "name": "University of Sargodha"}], "knowsLanguage": ["en", "de", "ur", "pa"], "sameAs": ["https://github.com/MohsinRaza512", "https://www.linkedin.com/in/mohsinraza-ai"]}}</script>
 </head>
-<body>
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Header / Navigation -->
   <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Mohsin Raza Home">
-        <span class="brand-mark" aria-hidden="true">MR</span>
-        <span>Mohsin Raza</span>
-      </a>
-
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
-          <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
-          <li><a href="#skills" data-i18n="nav_skills">Skills &amp; Certs</a></li>
-          <li><a href="#education" data-i18n="nav_education">Education</a></li>
-          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-controls">
-        <div class="lang-toggle" role="group" aria-label="Language switch">
-          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
-        </div>
-
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
-          <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
+    <div class="wrap bar-row">
+      <a class="brand" href="#top">Mohsin Raza</a>
+      <nav aria-label="Main"><ul><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <div class="controls">
+        <a href="de/" lang="de" hreflang="de">Deutsch</a>
+        <button type="button" id="themeToggle" aria-label="Switch between light and dark mode" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero" id="top">
-      <div class="container hero-grid">
+    <section class="hero">
+      <div class="wrap hero-grid">
         <div>
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="hero_status">Open to Full-Time Roles in Germany · Available Immediately</span>
-          </div>
-
           <h1>Mohsin Raza</h1>
-          <p class="hero-subtitle" data-i18n="hero_subtitle">
-            Data Science, Applied AI, Cloud &amp; Python/IoT Engineer
-          </p>
-          <p class="hero-lead" data-i18n="hero_lead">
-            M.Sc. Artificial Intelligence candidate at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU) and Gold Medalist in M.S. Computer Science, based in Nuremberg, Germany. Combining German enterprise database modernization experience at Ingersoll Rand with 5+ years of ICT systems and data analytics leadership to build reliable, production-oriented ML, data, and cloud/IoT solutions.
-          </p>
+          <p class="role">Machine learning, data and Python engineering in Nuremberg</p>
+          <p class="lead">I study Artificial Intelligence at FAU Erlangen-Nürnberg and already hold an M.S. in Computer Science, finished with a gold medal. Before that came more than five years of school IT and KPI reporting in Pakistan, and during my studies I did database and quality work at Ingersoll Rand. Below are four projects with their code and their measured results.</p>
+          <p class="actions"><a class="btn primary" href="#projects">See the projects</a> <a class="btn" href="mailto:mohsin512raza@gmail.com">Email me</a> <a class="more" href="https://github.com/MohsinRaza512">GitHub</a> <a class="more" href="https://www.linkedin.com/in/mohsinraza-ai">LinkedIn</a></p>
+        </div>
+        <dl class="facts">
+<div><dt>Looking for</dt><dd>Full-time role in Germany</dd></div>
+<div><dt>Start</dt><dd>As soon as possible</dd></div>
+<div><dt>Based in</dt><dd>Nuremberg, open to relocation</dd></div>
+<div><dt>Degree</dt><dd>M.Sc. AI at FAU, 85 of 120 ECTS, expected October 2027</dd></div>
+<div><dt>Languages</dt><dd>English C1, German A2 (learning B1)</dd></div>
+        </dl>
+      </div>
+    </section>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="7" height="7"></rect>
-                <rect x="14" y="3" width="7" height="7"></rect>
-                <rect x="14" y="14" width="7" height="7"></rect>
-                <rect x="3" y="14" width="7" height="7"></rect>
-              </svg>
-              <span data-i18n="cta_projects">View Projects</span>
-            </a>
-
-            <a class="btn btn-secondary" href="https://github.com/MohsinRaza512" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
-
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/mohsinraza-ai" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-
-            <a class="btn btn-secondary" href="#contact">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-              </svg>
-              <span data-i18n="cta_contact">Contact</span>
-            </a>
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="intro">Each result below can be traced to a file in the linked repository.</p>
+        <article class="project">
+          <div class="project-text">
+            <h3>Predicting the HOMO-LUMO gap of molecules</h3>
+            <p class="meta">Individual project, FAU Digital Alchemy, 10 ECTS</p>
+            <p class=result>Gradient boosting predicts the gap with a mean absolute error of 0.266 eV on molecules whose structures it has never seen.</p>
+            <p>Starting from 52,000 molecules in the COMPAS-2D dataset, I asked whether a molecule’s electronic gap can be predicted from its 2D structure, without an expensive DFT calculation. Seven regression models were trained and tested on a stratified sample of 5,000 of them, with 1,264 RDKit and Morgan fingerprint features.</p>
+            <p>The key decision was the split. No molecular scaffold appears in both training and test data, which gives a more honest estimate than a random split.</p>
+            <p class="tech"><span>Built with</span> Python, scikit-learn, XGBoost, RDKit, Pandas</p>
+            <p class="links"><a class="more" href="https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D">Code on GitHub<span class="sr">: Predicting the HOMO-LUMO gap of molecules</span></a> <a class="more" href="https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D/blob/main/COMPAS_2D_Digital_Alchemy_Report_final.pdf">Read the report (PDF)<span class="sr">: Predicting the HOMO-LUMO gap of molecules</span></a></p>
           </div>
-
-          <div class="highlights-strip" aria-label="Key Credentials">
-            <div class="highlight-card">
-              <div class="highlight-value">M.Sc. AI · FAU</div>
-              <div class="highlight-label" data-i18n="hl_fau">Erlangen-Nürnberg · 85 / 120 ECTS completed</div>
-            </div>
-            <div class="highlight-card">
-              <div class="highlight-value" data-i18n="hl_gold_val">Gold Medal</div>
-              <div class="highlight-label" data-i18n="hl_gold_lbl">M.S. Computer Science · 3.80/4.0 (1.2 DE equiv.)</div>
-            </div>
-            <div class="highlight-card">
-              <div class="highlight-value" data-i18n="hl_ir_val">Grade 1.0</div>
-              <div class="highlight-label" data-i18n="hl_ir_lbl">Ingersoll Rand reference ("vollste Zufriedenheit")</div>
-            </div>
-            <div class="highlight-card">
-              <div class="highlight-value" data-i18n="hl_exp_val">5+ Years</div>
-              <div class="highlight-label" data-i18n="hl_exp_lbl">Enterprise data, ICT operations &amp; analytics</div>
-            </div>
+          <figure>
+            <figcaption>Test R² by model, after tuning</figcaption>
+            <ul class="chart bars">
+<li class=best><span>Gradient boosting</span><span class="track"><span class="bar" style="width:75.2%"></span></span><span class="v">0.752</span></li>
+<li><span>XGBoost</span><span class="track"><span class="bar" style="width:74.9%"></span></span><span class="v">0.749</span></li>
+<li><span>Ridge</span><span class="track"><span class="bar" style="width:71.2%"></span></span><span class="v">0.712</span></li>
+<li><span>ElasticNet</span><span class="track"><span class="bar" style="width:70.7%"></span></span><span class="v">0.707</span></li>
+<li><span>Lasso</span><span class="track"><span class="bar" style="width:70.5%"></span></span><span class="v">0.705</span></li>
+<li><span>Linear regression</span><span class="track"><span class="bar" style="width:66.7%"></span></span><span class="v">0.667</span></li>
+<li><span>Random forest</span><span class="track"><span class="bar" style="width:66.6%"></span></span><span class="v">0.666</span></li>
+</ul>
+            <p class="note">Higher is better. Scaffold split, 5,000-molecule sample.</p>
+          </figure>
+        </article>
+        <article class="project">
+          <div class="project-text">
+            <h3>Fine-tuning SAM-Med for heart segmentation</h3>
+            <p class="meta">FAU Representation Learning project, AIBE, IDEA Lab</p>
+            <p class=result>Fine-tuning on just 14 images lifted point-prompt Dice from 0.178 to 0.487 and box-prompt Dice from 0.786 to 0.825.</p>
+            <p>I froze the image encoder of SAM-Med, trained the prompt encoder and mask decoder with BCE and Dice loss, and tested point, box and combined prompts under small spatial shifts.</p>
+            <p>More training did not help every prompt type: box prompts peaked after one epoch and fell to 0.698 by epoch ten. The same 14 images were used for training and evaluation, so these scores show adaptation and not performance on new patients.</p>
+            <p class="tech"><span>Built with</span> Python, PyTorch, SAM-Med, NumPy, Matplotlib</p>
+            <p class="links"><a class="more" href="https://github.com/MohsinRaza512/Representation-Learning-Project">Code on GitHub<span class="sr">: Fine-tuning SAM-Med for heart segmentation</span></a> <a class="more" href="https://github.com/MohsinRaza512/Representation-Learning-Project/blob/main/results/prompt_type_comparison_debug/summary.csv">Raw results (CSV)<span class="sr">: Fine-tuning SAM-Med for heart segmentation</span></a></p>
           </div>
+          <figure>
+            <figcaption>Mean Dice before and after fine-tuning</figcaption>
+            <p class="legend" aria-hidden="true"><span class="dot a"></span>Original<span class="dot b"></span>Fine-tuned</p>
+<ul class="chart dumbbell">
+<li><span>Point</span><span class="track"><span class="span" style="left:17.8%;width:30.9%"></span><span class="dot a" style="left:17.8%"></span><span class="dot b" style="left:48.7%"></span></span><span class="v"><span class="sr">Original </span>0.178<span aria-hidden="true"> → </span><span class="sr">, Fine-tuned </span><b>0.487</b></span></li>
+<li><span>Box</span><span class="track"><span class="span" style="left:78.6%;width:3.9%"></span><span class="dot a" style="left:78.6%"></span><span class="dot b" style="left:82.5%"></span></span><span class="v"><span class="sr">Original </span>0.786<span aria-hidden="true"> → </span><span class="sr">, Fine-tuned </span><b>0.825</b></span></li>
+<li><span>Point and box</span><span class="track"><span class="span" style="left:76.0%;width:3.6%"></span><span class="dot a" style="left:76.0%"></span><span class="dot b" style="left:79.6%"></span></span><span class="v"><span class="sr">Original </span>0.760<span aria-hidden="true"> → </span><span class="sr">, Fine-tuned </span><b>0.796</b></span></li>
+</ul>
+            <p class="note">Higher is better. Best epoch for each prompt type.</p>
+          </figure>
+        </article>
+        <article class="project">
+          <div class="project-text">
+            <h3>A multi-agent content workflow that checks its own claims</h3>
+            <p class="meta">Take-home case</p>
+            <p class=result>Nine of nine drafts finished in the recorded run, and a critic checks each chosen text against the product facts.</p>
+            <p>A planner, parallel writers, a judge and a critic work as separate, retryable steps in Inngest. Zod schemas check every handover between agents.</p>
+            <p>I gave the critic the power to overrule the judge, because a well-written text can still make a false claim. If one writer fails, the run still finishes with partial results.</p>
+            <p class="tech"><span>Built with</span> TypeScript, Inngest, Zod, Next.js</p>
+            <p class="links"><a class="more" href="https://github.com/MohsinRaza512/maya-content-workflow">Code on GitHub<span class="sr">: A multi-agent content workflow that checks its own claims</span></a> <a class="more" href="https://github.com/MohsinRaza512/maya-content-workflow/blob/main/NOTES.md">Design decisions<span class="sr">: A multi-agent content workflow that checks its own claims</span></a></p>
+          </div>
+          <figure>
+            <figcaption>One recorded run</figcaption>
+            <ol class="steps">
+<li><b>Planner</b><span>splits each topic into angles</span></li>
+<li><b>Writers</b><span>9 of 9 drafts finished, in parallel</span></li>
+<li><b>Live signal</b><span>Hacker News data, with a fallback</span></li>
+<li><b>Judge</b><span>scores drafts and gives reasons</span></li>
+<li><b>Critic</b><span>checks claims, can overrule the judge</span></li>
+</ol>
+            <p class="note">18 model calls, no degraded steps, about 105 seconds.</p>
+          </figure>
+        </article>
+        <article class="project">
+          <div class="project-text">
+            <h3>An API agent that also tests the onboarding path</h3>
+            <p class="meta">Work sample for an internship application</p>
+            <p class=result>The check found that four of seven documented onboarding steps were failing for new developers.</p>
+            <p>I built an autonomous Python agent for the marx.finance API, and a canary that walks through the documented steps as a new developer would. The agent works around the failures it can.</p>
+            <p>It discards any draft without a citable source and remembers which threads it has answered, so it never replies twice. The 18 tests run offline.</p>
+            <p class="tech"><span>Built with</span> Python, SQLite, pytest, LLM APIs</p>
+            <p class="links"><a class="more" href="https://github.com/MohsinRaza512/marx-swarm-agent">Code on GitHub<span class="sr">: An API agent that also tests the onboarding path</span></a> <a class="more" href="https://github.com/MohsinRaza512/marx-swarm-agent#what-running-it-surfaced">Findings<span class="sr">: An API agent that also tests the onboarding path</span></a></p>
+          </div>
+          <figure>
+            <figcaption>Onboarding check, July 2026</figcaption>
+            <ul class="checks">
+<li class="ok"><span>Skill guide reachable</span><b>Pass</b></li>
+<li class="ok"><span>Market data</span><b>Pass</b></li>
+<li class="no"><span>Crypto quotes plausible</span><b>Fail</b></li>
+<li class="no"><span>Open threads available</span><b>Fail</b></li>
+<li class="ok"><span>Discussions available</span><b>Pass</b></li>
+<li class="no"><span>Thread context</span><b>Fail</b></li>
+<li class="no"><span>Ticker metadata</span><b>Fail</b></li>
+</ul>
+            <p class="note">3 of 7 documented steps passed.</p>
+          </figure>
+        </article>
+        <div class="thesis"><h3>Master’s thesis: ML anomaly detection and IoT/LPWAN interface</h3><p>In progress at the FAU Chair of Information Technology and Communication Electronics (LIKE), in collaboration with the mioty Alliance. I am extending a thin-gateway interface between IoT/LPWAN base stations and the cloud, using production-style Python with secure WebSocket/TLS communication on Linux and Raspberry Pi. The second part is ML-based anomaly and intrusion detection. Further details are under a non-disclosure agreement.</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <article class="job">
+          <div class="when"><p>May 2024 to March 2025</p><p>Bad Neustadt a. d. Saale, hybrid</p></div>
+          <div>
+            <h3>Working Student in Quality Assurance</h3>
+            <p class="org">Ingersoll Rand (Gardner Denver Deutschland GmbH, Elmo Rietschle)</p>
+            <ul>
+<li>Supported the migration of a legacy database to a central cloud platform, working with IT and engineering teams.</li>
+<li>Analysed the existing database structure, ran SQL upgrades and tested data integrity.</li>
+<li>Cleaned and analysed operational data with Python, SQL, Excel and SAP for quality-control reports.</li>
+<li>Helped plan IT projects and kept the intranet, product information and workflow documentation up to date.</li>
+</ul>
+<p class="ref">German reference letter (Arbeitszeugnis) with the top rating: <span lang="de">„stets zu unserer vollsten Zufriedenheit“</span></p>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when"><p>April 2018 to October 2023</p><p>Sargodha, Pakistan</p></div>
+          <div>
+            <h3>Assistant Education Officer (BS-16), ICT and Data</h3>
+            <p class="org">School Education Department, Government of Punjab</p>
+            <ul>
+<li>Evaluated enrolment, retention and monthly assessment data across schools and reported recommendations.</li>
+<li>Rolled out ICT projects with international partners in several schools.</li>
+<li>Trained teachers and administrative staff, and supported their hardware and software.</li>
+<li>Supervised compliance and asset audits and coordinated annual improvement plans.</li>
+</ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <dl class="rows">
+<div><dt>Data</dt><dd>Python (Pandas, NumPy, pytest), SQL (PostgreSQL, SQLite), ETL pipelines, Excel, SAP</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, PyTorch, RDKit, feature engineering, anomaly detection, image segmentation</dd></div>
+<div><dt>AI agents</dt><dd>LLM workflows, multi-agent orchestration, Claude Code and Agent SDK, TypeScript</dd></div>
+<div><dt>Cloud and systems</dt><dd>AWS (migration, DMS, MGN), Docker, Linux and SSH, Git, GitHub and GitLab, PowerShell</dd></div>
+<div><dt>Networks and IoT</dt><dd>TCP/IP, WebSocket, TLS, Raspberry Pi, industrial IoT and LPWAN</dd></div>
+        </dl>
+        <h3 class="sub">Courses and certificates</h3>
+        <div class="certs">
+<div><h4>AWS and BeSA <span>2025 – 2026</span></h4><ul><li>AWS Cloud Practitioner Essentials</li><li>Migration and Modernization on AWS</li><li>Storage and Data Migration on AWS</li><li>AWS Migration Tools and MGN Deep Dive</li><li>Modernization Patterns and Pathways on AWS</li><li>Agentic AI on AWS (BeSA)</li></ul></div>
+<div><h4>Anthropic <span>2026</span></h4><ul><li>Claude Code 101</li><li>Claude 101</li><li>Introduction to Claude Cowork</li></ul></div>
+<div><h4>ISC2, Ingersoll Rand, PMIU-PESRP <span>2021 – 2025</span></h4><ul><li>ISC2 Candidate, Cybersecurity (2025)</li><li>Industrial Internet of Things, Ingersoll Rand (2024)</li><li>Technology Security, Ingersoll Rand (2024)</li><li>Data Science Essentials, PMIU-PESRP (2021)</li></ul></div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Projects -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header">
+    <section id="education">
+      <div class="wrap">
+        <h2>Education</h2>
+        <article class="job">
+          <div class="when"><p>Since October 2023, expected October 2027</p></div>
           <div>
-            <div class="section-kicker" data-i18n="proj_kicker">Selected Work</div>
-            <h2 class="section-title" data-i18n="proj_title">Featured Projects &amp; Research</h2>
-            <p class="section-desc" data-i18n="proj_desc">
-              Verified engineering, machine learning, multi-agent AI, and data pipeline work with reproducible benchmarks and public GitHub repositories.
-            </p>
+            <h3>M.Sc. Artificial Intelligence</h3>
+            <p class="org">Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)</p>
+            <p>85 of 120 ECTS completed. Modules include Advanced Design &amp; Programming (1.7), People Analytics (2.0), Enterprise Knowledge Management (2.0), Digital Alchemy (2.3), Pattern Recognition and Representation Learning.</p>
           </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
-            <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false" data-i18n="filter_ml">ML &amp; AI</button>
-            <button type="button" class="filter-btn" data-filter="agents" aria-pressed="false" data-i18n="filter_agents">AI Agents</button>
-            <button type="button" class="filter-btn" data-filter="data" aria-pressed="false" data-i18n="filter_data">Data &amp; IoT</button>
+        </article>
+        <article class="job">
+          <div class="when"><p>September 2018 to August 2020</p></div>
+          <div>
+            <h3>M.S. Computer Science</h3>
+            <p class="org">The University of Lahore, Pakistan</p>
+            <p>Gold medal, CGPA 3.80 of 4.0 (German equivalent 1.2). High Achievers Award and merit scholarship.</p>
           </div>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1: HOMO-LUMO -->
-          <article class="project-card" data-category="ml data">
-            <div class="project-top">
-              <span class="project-badge">ML &amp; Scientific Data</span>
-              <a class="project-link-icon" href="https://github.com/MohsinRaza512/Digital-Alchemy-Project_HOMO-LUMO-Gap-Prediction-COMPAS2D" target="_blank" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <h3 class="project-title" data-i18n="p1_title">HOMO-LUMO Gap Prediction (COMPAS-2D)</h3>
-            <p class="project-desc" data-i18n="p1_desc">
-              Leak-free machine learning pipeline over 52,000 heteroaromatic molecules (FAU Digital Alchemy, 10 ECTS). Engineered 1,264-dimensional RDKit + Morgan fingerprint features with verified zero-overlap Murcko scaffold splits and uniform RandomizedSearchCV across 7 regression models, plus ablation and outlier diagnostics.
-            </p>
-            <div class="metrics-row">
-              <span class="metric-chip">R² = 0.752 (GB)</span>
-              <span class="metric-chip">MAE = 0.266 eV</span>
-              <span class="metric-chip">σ_R² ≤ 0.02</span>
-              <span class="metric-chip">1,264 Features</span>
-            </div>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">scikit-learn</span>
-              <span class="tag">XGBoost</span>
-              <span class="tag">RDKit</span>
-              <span class="tag">Pandas</span>
-            </div>
-          </article>
-
-          <!-- Project 2: SAM-Med -->
-          <article class="project-card" data-category="ml">
-            <div class="project-top">
-              <span class="project-badge">Computer Vision · Medical AI</span>
-              <a class="project-link-icon" href="https://github.com/MohsinRaza512/Representation-Learning-Project" target="_blank" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <h3 class="project-title" data-i18n="p2_title">Fine-Tuning SAM-Med for Cardiac Segmentation</h3>
-            <p class="project-desc" data-i18n="p2_desc">
-              Fine-tuned the SAM-Med medical foundation model (frozen image encoder, trainable prompt encoder + mask decoder with BCE + Dice loss) on a small cardiac dataset at FAU AIBE / IDEA Lab. Built a reproducible prompt-sensitivity and spatial perturbation evaluation suite tracking Dice overlap and HD95 boundary stability.
-            </p>
-            <div class="metrics-row">
-              <span class="metric-chip">Mean Dice 0.75–0.80</span>
-              <span class="metric-chip">Baseline 0.57–0.59</span>
-              <span class="metric-chip">Peak Dice 0.825</span>
-            </div>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">PyTorch</span>
-              <span class="tag">SAM-Med</span>
-              <span class="tag">NumPy</span>
-              <span class="tag">Matplotlib</span>
-            </div>
-          </article>
-
-          <!-- Project 3: Maya Content Workflow -->
-          <article class="project-card" data-category="agents">
-            <div class="project-top">
-              <span class="project-badge">Multi-Agent AI</span>
-              <a class="project-link-icon" href="https://github.com/MohsinRaza512/maya-content-workflow" target="_blank" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <h3 class="project-title" data-i18n="p3_title">Multi-Agent Content Workflow (maya-content-workflow)</h3>
-            <p class="project-desc" data-i18n="p3_desc">
-              Orchestrated multi-agent AI pipeline implementing a Planner → parallel writers → judge → critic architecture. Built with durable step orchestration in Inngest and strict end-to-end runtime schema validation using Zod in TypeScript.
-            </p>
-            <div class="tags-row">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Inngest</span>
-              <span class="tag">Zod</span>
-              <span class="tag">LLM Orchestration</span>
-            </div>
-          </article>
-
-          <!-- Project 4: Marx Swarm Agent -->
-          <article class="project-card" data-category="agents data">
-            <div class="project-top">
-              <span class="project-badge">AI Agents · API Testing</span>
-              <a class="project-link-icon" href="https://github.com/MohsinRaza512/marx-swarm-agent" target="_blank" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-            <h3 class="project-title" data-i18n="p4_title">Autonomous API Agent &amp; Onboarding Canary (marx-swarm-agent)</h3>
-            <p class="project-desc" data-i18n="p4_desc">
-              Autonomous AI agent for the marx.finance API combined with an automated onboarding canary and offline test suite that instruments the developer activation funnel and surfaces reproducible API defects.
-            </p>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">LLM Agents</span>
-              <span class="tag">API Diagnostics</span>
-              <span class="tag">Automated Testing</span>
-            </div>
-          </article>
-
-          <!-- Project 5: Master's Thesis (STRICTLY NDA-SAFE & HIGH-LEVEL, Full-Width Featured Research Card) -->
-          <article class="project-card project-card--featured" data-category="ml data">
-            <div class="project-top">
-              <span class="project-badge nda" data-i18n="p5_badge">Academic Thesis · In Progress · NDA</span>
-            </div>
-            <h3 class="project-title" data-i18n="p5_title">Master's Thesis — ML Anomaly Detection &amp; IoT/LPWAN Interface</h3>
-            <p class="project-desc" data-i18n="p5_desc">
-              Master's thesis (in progress) at FAU Chair of Information Technology and Communication Electronics (LIKE) in collaboration with the mioty Alliance. Focuses on extending a thin-gateway base-station-to-cloud IoT/LPWAN interface using production-style Python with secure WebSocket/TLS communication on Linux/Raspberry Pi, alongside ML-based anomaly and intrusion detection.
-            </p>
-            <div class="tags-row">
-              <span class="tag">Python</span>
-              <span class="tag">scikit-learn</span>
-              <span class="tag">WebSocket / TLS</span>
-              <span class="tag">Linux / SSH</span>
-              <span class="tag">Raspberry Pi</span>
-              <span class="tag">mioty / LPWAN</span>
-            </div>
-          </article>
-        </div>
+        </article>
+        <article class="job">
+          <div class="when"><p>September 2013 to July 2017</p></div>
+          <div>
+            <h3>B.S. Computer Science</h3>
+            <p class="org">University of Sargodha, Pakistan</p>
+            <p>CGPA 3.65 of 4.0.</p>
+          </div>
+        </article>
+        <h3 class="sub">Languages</h3>
+        <dl class="rows">
+<div><dt>English</dt><dd>C1, IELTS 7.0</dd></div>
+<div><dt>German</dt><dd>A2, learning B1</dd></div>
+<div><dt>Urdu and Punjabi</dt><dd>Native</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Experience -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker" data-i18n="exp_kicker">Career Track</div>
-            <h2 class="section-title" data-i18n="exp_title">Work Experience</h2>
-            <p class="section-desc" data-i18n="exp_desc">
-              Hands-on German industrial enterprise experience combined with over five years of multi-site ICT systems and data evaluation leadership.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <!-- Ingersoll Rand -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role" data-i18n="exp1_role">Working Student — Data Analyst, Database Modernization &amp; IT Quality Assurance</h3>
-                <div class="exp-company">Ingersoll Rand (Gardner Denver Deutschland GmbH — Elmo Rietschle)</div>
-              </div>
-              <div class="exp-meta">
-                <div>May 2024 – Mar 2025</div>
-                <div data-i18n="exp1_loc">Bad Neustadt a. d. Saale, Germany (Hybrid)</div>
-              </div>
-            </div>
-            <ul class="exp-bullets">
-              <li data-i18n="exp1_b1">Collaborated with cross-functional IT and engineering teams to support migrating a legacy database system to a centralized, secure cloud-based platform, improving scalability and data reliability.</li>
-              <li data-i18n="exp1_b2">Analyzed legacy database architectures, executed SQL upgrades, and performed thorough data integrity testing and validation.</li>
-              <li data-i18n="exp1_b3">Processed, cleaned, and analyzed operational datasets using Python, SQL, MS Excel, and SAP to produce quality-control reports and visualizations for decision-making.</li>
-              <li data-i18n="exp1_b4">Supported IT project planning and implementation, maintained intranet and product documentation, and authored clear technical workflow records.</li>
-            </ul>
-            <div class="exp-note" data-i18n="exp1_ref">
-              Official German Reference (Arbeitszeugnis): Grade 1 — "stets zu unserer vollsten Zufriedenheit"
-            </div>
-          </article>
-
-          <!-- AEO -->
-          <article class="exp-card">
-            <div class="exp-header">
-              <div>
-                <h3 class="exp-role" data-i18n="exp2_role">Assistant Education Officer (BS-16) — ICT &amp; Data Analytics</h3>
-                <div class="exp-company" data-i18n="exp2_comp">School Education Department, Government of Punjab</div>
-              </div>
-              <div class="exp-meta">
-                <div>Apr 2018 – Oct 2023</div>
-                <div>Sargodha, Pakistan</div>
-              </div>
-            </div>
-            <ul class="exp-bullets">
-              <li data-i18n="exp2_b1">Implemented ICT-based education initiatives with international partners to expand digital infrastructure and adoption across multiple schools.</li>
-              <li data-i18n="exp2_b2">Delivered technical training for teaching and administrative staff while providing ongoing hardware/software IT support and system maintenance across multi-site facilities.</li>
-              <li data-i18n="exp2_b3">Conducted data-driven evaluations of enrollment, retention KPIs, and monthly assessment metrics (LND/PEC), producing structured reports with actionable recommendations.</li>
-              <li data-i18n="exp2_b4">Supervised performance indicators, compliance, and asset/record audits, coordinating annual improvement plans across assigned schools.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills & Certifications -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker" data-i18n="sk_kicker">Capabilities</div>
-            <h2 class="section-title" data-i18n="sk_title">Technical Stack &amp; Certifications</h2>
-          </div>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3 data-i18n="sk_g1">Languages &amp; Data</h3>
-            <div class="skill-pills">
-              <span class="skill-pill">Python (pytest)</span>
-              <span class="skill-pill">SQL (PostgreSQL, SQLite)</span>
-              <span class="skill-pill">TypeScript</span>
-              <span class="skill-pill">PowerShell</span>
-              <span class="skill-pill">Pandas &amp; NumPy</span>
-              <span class="skill-pill">ETL / Data Pipelines</span>
-              <span class="skill-pill">MS Excel (Advanced)</span>
-              <span class="skill-pill">SAP</span>
-              <span class="skill-pill">LaTeX</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 data-i18n="sk_g2">ML, AI &amp; Agentic Workflows</h3>
-            <div class="skill-pills">
-              <span class="skill-pill">PyTorch</span>
-              <span class="skill-pill">scikit-learn</span>
-              <span class="skill-pill">XGBoost</span>
-              <span class="skill-pill">RDKit</span>
-              <span class="skill-pill">Anomaly Detection</span>
-              <span class="skill-pill">Medical Computer Vision</span>
-              <span class="skill-pill">Feature Engineering</span>
-              <span class="skill-pill">LLMs &amp; Multi-Agent Systems</span>
-              <span class="skill-pill">Claude Code / Agent SDK</span>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h3 data-i18n="sk_g3">Cloud, Systems &amp; IoT</h3>
-            <div class="skill-pills">
-              <span class="skill-pill">AWS (Migration, DMS, MGN)</span>
-              <span class="skill-pill">Docker</span>
-              <span class="skill-pill">Linux &amp; SSH</span>
-              <span class="skill-pill">Git / GitHub / GitLab</span>
-              <span class="skill-pill">TCP/IP Networking</span>
-              <span class="skill-pill">WebSocket &amp; TLS / mTLS</span>
-              <span class="skill-pill">Raspberry Pi</span>
-              <span class="skill-pill">Industrial IoT / LPWAN</span>
-              <span class="skill-pill">IT Security &amp; Compliance</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="certs-grid">
-          <div class="cert-card">
-            <div class="cert-issuer">AWS &amp; BeSA Cloud Academy (2025–2026)</div>
-            <ul class="cert-list">
-              <li>AWS Cloud Practitioner Essentials</li>
-              <li>Migration and Modernization on AWS</li>
-              <li>Storage and Data Migration on AWS</li>
-              <li>AWS Migration Tools &amp; AWS MGN Deep Dive</li>
-              <li>Modernization Patterns &amp; Pathways on AWS</li>
-              <li>Agentic AI on AWS (BeSA)</li>
-            </ul>
-          </div>
-
-          <div class="cert-card">
-            <div class="cert-issuer">Anthropic (2026)</div>
-            <ul class="cert-list">
-              <li>Claude Code 101</li>
-              <li>Claude 101</li>
-              <li>Introduction to Claude Cowork</li>
-            </ul>
-          </div>
-
-          <div class="cert-card">
-            <div class="cert-issuer" data-i18n="cert_sec">Security, Industry &amp; Data</div>
-            <ul class="cert-list">
-              <li>ISC2 Candidate — Cybersecurity (2025)</li>
-              <li>Industrial Internet of Things (IIoT) — Ingersoll Rand (2024)</li>
-              <li>Technology Security — Ingersoll Rand (2024)</li>
-              <li>Data Science Essentials — PMIU-PESRP (2021)</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education & Languages -->
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker" data-i18n="edu_kicker">Academic Foundation</div>
-            <h2 class="section-title" data-i18n="edu_title">Education &amp; Languages</h2>
-          </div>
-        </div>
-
-        <div class="edu-grid">
-          <article class="edu-card">
-            <div class="edu-period" data-i18n="edu1_period">Oct 2023 – Present (Expected Oct 2027)</div>
-            <h3 class="edu-degree">M.Sc. Artificial Intelligence</h3>
-            <div class="edu-school">Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)</div>
-            <p class="edu-detail" data-i18n="edu1_detail">
-              85 / 120 ECTS completed in Germany. Key modules: Advanced Design &amp; Programming (1.7), People Analytics (2.0), Enterprise Knowledge Management (2.0), Digital Alchemy (2.3), Pattern Recognition, Speech &amp; Language Processing, Representation Learning.
-            </p>
-          </article>
-
-          <article class="edu-card">
-            <div class="edu-period">Sep 2018 – Aug 2020</div>
-            <h3 class="edu-degree" data-i18n="edu2_deg">M.S. Computer Science (Gold Medal)</h3>
-            <div class="edu-school">The University of Lahore, Pakistan</div>
-            <p class="edu-detail" data-i18n="edu2_detail">
-              CGPA 3.80 / 4.0 (German grade equivalent 1.2). Gold Medal Distinction, High Achievers Award, and Merit Scholarship. Focus on Machine Learning, Advanced AI, Computer Networks, Operating Systems, and Data Mining.
-            </p>
-          </article>
-
-          <article class="edu-card">
-            <div class="edu-period">Sep 2013 – Jul 2017</div>
-            <h3 class="edu-degree">B.S. Computer Science</h3>
-            <div class="edu-school">University of Sargodha, Pakistan</div>
-            <p class="edu-detail" data-i18n="edu3_detail">
-              CGPA 3.65 / 4.0 (80.97%). Strong core computer science foundation across Data Structures &amp; Algorithms, Database Systems, Computer Architecture, Software Engineering, Operating Systems, and Neural Networks.
-            </p>
-          </article>
-        </div>
-
-        <div class="languages-bar">
-          <div class="languages-title" data-i18n="lang_title">Languages</div>
-          <div class="languages-items">
-            <span class="lang-chip" data-i18n="lang_en"><strong>English:</strong> C1 (Fluent · IELTS 7.0)</span>
-            <span class="lang-chip" data-i18n="lang_de"><strong>German:</strong> A2 (Actively Learning B1)</span>
-            <span class="lang-chip" data-i18n="lang_ur"><strong>Urdu &amp; Punjabi:</strong> Native</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <div>
-            <div class="section-kicker" data-i18n="cnt_kicker">Get In Touch</div>
-            <h2 data-i18n="cnt_title">Open to Full-Time Opportunities Across Germany</h2>
-            <p data-i18n="cnt_desc">
-              Looking for full-time roles in Data Analytics, Data Science, Applied AI/ML, Cloud &amp; Solutions, IT/Data Center Operations, or Python/IoT Engineering. Based in Nuremberg and open to relocation across Germany.
-            </p>
-            <div class="visa-note" data-i18n="cnt_visa">
-              I am a non-EU student in Germany; for full-time employment I would apply for an EU Blue Card.
-            </div>
-          </div>
-
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:mohsin512raza@gmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-              </svg>
-              <span>mohsin512raza@gmail.com</span>
-            </a>
-
-            <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="mohsin512raza@gmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span data-i18n="cnt_copy">Copy Email Address</span>
-            </button>
-
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/mohsinraza-ai" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-              </svg>
-              <span>linkedin.com/in/mohsinraza-ai</span>
-            </a>
-
-            <a class="btn btn-secondary" href="https://github.com/MohsinRaza512" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-              </svg>
-              <span>github.com/MohsinRaza512</span>
-            </a>
-
-            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
-          </div>
-        </div>
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let’s talk</h2>
+        <p class="lead">I’m looking for a full-time role in data science, machine learning, data analysis or Python engineering, and I’m open to cloud and IoT positions too. I live in Nuremberg and would relocate within Germany.</p>
+        <p class="mail"><a href="mailto:mohsin512raza@gmail.com">mohsin512raza@gmail.com</a></p>
+        <p class="actions"><a class="btn primary" href="mailto:mohsin512raza@gmail.com?subject=CV%20request">Request my CV</a> <button type="button" class="btn" id="copyEmail" data-email="mohsin512raza@gmail.com" data-done="Email address copied" hidden>Copy email address</button> <a class="more" href="https://www.linkedin.com/in/mohsinraza-ai">LinkedIn</a> <a class="more" href="https://github.com/MohsinRaza512">GitHub</a></p>
+        <p id="copyStatus" class="status" role="status"></p>
+        <p class="visa">I’m a non-EU student in Germany. For full-time employment I would apply for an EU Blue Card.</p>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div>&copy; <span id="year">2026</span> Mohsin Raza · Nuremberg, Germany</div>
-        <div class="footer-links">
-          <span data-i18n="footer_privacy_badge">Zero cookies · Zero tracking</span>
-          <button type="button" class="footer-link-btn" id="legalToggle" aria-expanded="false" aria-controls="legalPanel" data-i18n="footer_legal">
-            Privacy &amp; Legal Notice (Datenschutz / Hinweis)
-          </button>
-        </div>
-      </div>
-
-      <div class="legal-panel" id="legalPanel" hidden>
-        <h3 data-i18n="legal_title">Privacy &amp; Site Notice (Datenschutz &amp; Hinweis)</h3>
-        <p data-i18n="legal_p1">
-          This is a strictly personal, non-commercial portfolio website for job application purposes (Mohsin Raza, Nuremberg, Germany — Contact: mohsin512raza@gmail.com).
-        </p>
-        <p data-i18n="legal_p2">
-          Privacy (GDPR / DSGVO): This static site sets no cookies, uses no third-party analytics or tracking scripts, and loads no external web fonts. Theme and language preferences are stored strictly locally in your browser (localStorage). Hosting is provided via GitHub Pages (GitHub, Inc.), which may process standard server access logs (such as IP address) for technical delivery and security.
-        </p>
-      </div>
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Mohsin Raza. No cookies, no tracking.</p>
+      <details>
+        <summary>Privacy and site notice</summary>
+<p>This is a personal, non-commercial website for job applications. Responsible: Mohsin Raza, Nuremberg, Germany, mohsin512raza@gmail.com.</p>
+<p>The site sets no cookies, uses no analytics and loads nothing from other providers; the font is served from this site. If you switch between light and dark mode, that choice is saved only in your browser (localStorage).</p>
+<p>The site is hosted on GitHub Pages (GitHub, Inc., USA). GitHub may process your IP address in server logs to deliver the site and keep it secure (Art. 6(1)(f) GDPR). See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+      </details>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
